@@ -1,4 +1,9 @@
-<!DOCTYPE html>
+import streamlit as st
+import streamlit.components.v1 as components
+
+st.set_page_config(page_title="미사고에서 탈출하기", layout="wide")
+
+html_code = """<!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
@@ -1320,3 +1325,6 @@
   </script>
 </body>
 </html>
+"""
+
+components.html(html_code, height=640, scrolling=False)
